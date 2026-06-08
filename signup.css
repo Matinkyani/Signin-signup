@@ -1,0 +1,154 @@
+
+body {
+  font-family: 'Vazirmatn', sans-serif;
+  background: linear-gradient(135deg, #48a6a8, #ebf8e1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  direction: rtl;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.login-form,
+.signup-form {
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  width: 360px;
+  box-sizing: border-box;
+  transition: 0.3s ease;
+}
+
+h2 {
+  text-align: center;
+  color: #48a6a8;
+  margin-bottom: 25px;
+}
+
+label {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 5px;
+  display: block;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: 0.3s ease;
+  box-sizing: border-box;
+}
+
+input:focus {
+  border-color: #48a6a8;
+  outline: none;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #48a6a8;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #3e8b8d;
+}
+
+.note {
+  text-align: center;
+  font-size: 13px;
+  margin-top: 10px;
+  color: #666;
+}
+
+.note a {
+  color: #48a6a8;
+  text-decoration: none;
+}
+
+.note a:hover {
+  text-decoration: underline;
+}
+
+.message {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+
+@media (max-width: 480px) {
+  body {
+    height: auto;
+    align-items: flex-start;
+    padding-top: 50px;
+    background: linear-gradient(145deg, #70c7c9, #e2f2e2);
+  }
+
+  .login-form,
+  .signup-form {
+    width: 100%;
+    max-width: 330px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 10px;
+  }
+
+  h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+
+  input {
+    padding: 8px;
+    font-size: 13px;
+  }
+
+  .submit-btn {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .message {
+    font-size: 13px;
+  }
+
+  .note {
+    font-size: 12px;
+  }
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+  .login-form,
+  .signup-form {
+    width: 80%;
+    max-width: 400px;
+  }
+  h2 {
+    font-size: 22px;
+  }
+}
+
+
+@media (min-width: 1200px) {
+  .login-form,
+  .signup-form {
+    width: 400px;
+  }
+}
